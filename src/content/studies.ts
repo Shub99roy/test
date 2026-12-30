@@ -1,0 +1,111 @@
+// Illustrative design studies only.
+export const studies = [
+  {
+    title: "Street frontage",
+    image: "/avenue.webp",
+    detail: "A glazed shopfront and a recessed turn into the residential entrance.",
+    coordination: "Compare the shop ceiling with the residential floor above. Mark where a service riser can continue through both uses without occupying a shop window.",
+    position: "53% center",
+    alt: "Concept of a tree-lined street with a glazed ground floor and planted balconies",
+    sector: "Mixed Use",
+    service: "Architectural Design",
+    description:
+      "A recessed entrance gives residents a distinct way home alongside a glazed commercial frontage. Planted balconies provide a transition from the street to the private rooms above.",
+  },
+  {
+    title: "Residential detail",
+    image: "/brick.webp",
+    detail: "The pale surround catches the sun while the recessed timber lining stays in shade.",
+    coordination: "Draw the balcony edge in section. Review how the planter drains, where the screen is supported and how the outside face could be reached for maintenance.",
+    position: "62% center",
+    alt: "Close view of terracotta cladding, timber screens and balcony planting",
+    sector: "Housing",
+    service: "Architectural Design",
+    description:
+      "Deep window frames cast shadows over the glass. A change from brick to timber marks the balcony as an outdoor room.",
+  },
+  {
+    title: "Hotel interior",
+    image: "/lobby.webp",
+    detail: "The curved stone stair gives way to a quieter strip of timber-screened seating.",
+    coordination: "Place lighting and power points on the furniture plan. A guest should be able to charge a phone without a cable crossing the luggage route.",
+    position: "31% center",
+    alt: "A curved stone staircase and slatted timber screen in a hotel lobby",
+    sector: "Hotels",
+    service: "Interior Design",
+    description:
+      "A curved stair leads guests through the lobby. A timber screen filters the afternoon sun while keeping the garden in view.",
+  },
+  {
+    title: "Temple courtyard",
+    image: "/temple.webp",
+    detail: "Carved stone and the rise of the entrance steps give the threshold depth.",
+    coordination: "Map rainwater leaving the steps against the route across the court. Review the side approach with people who will set up and clear away after gatherings.",
+    position: "52% center",
+    alt: "Ornamental stone temple entrance and courtyard in warm morning light",
+    sector: "Temples",
+    service: "Architectural Design",
+    description:
+      "The open court gives visitors space to gather before a series of steps and carved thresholds leads them into the temple.",
+  },
+  {
+    title: "Institutional facade",
+    image: "/court.webp",
+    detail: "Perforated brickwork filters the upper light above the sheltered ground floor.",
+    coordination: "Study the junction between the screen and the projecting slab. The support, rainwater path and access for cleaning all meet along this edge.",
+    position: "50% center",
+    alt: "Terracotta screen shading a courtyard entrance under a rain tree",
+    sector: "Institutions",
+    service: "Architectural Design",
+    description:
+      "A perforated brick screen shades the upper floor. Below, a deep overhang creates a sheltered walk between the courtyard and the entrance.",
+  },
+  {
+    title: "Residential towers",
+    image: "/towers.webp",
+    detail: "The low clubhouse marks the transition from the street to the residential towers.",
+    coordination: "Trace service access to the clubhouse separately from the walk home. A shared driveway needs a place for deliveries to stop while residents pass.",
+    position: "60% center",
+    alt: "Aerial study of two residential towers and a low clubhouse at dusk",
+    sector: "Housing",
+    service: "Master Planning",
+    description:
+      "Two towers share a landscaped arrival court. The lower clubhouse sits near the entrance, keeping leisure spaces close to the street and away from the apartment lobbies.",
+  },
+  {
+    title: "Corner office",
+    image: "/office.webp",
+    detail: "The rhythm of terracotta fins opens into a deep, glazed corner entrance.",
+    coordination: "Overlay likely partition positions on a facade bay. Check that lighting zones, outlets and air distribution can still serve a subdivided floor.",
+    position: "50% center",
+    alt: "Terracotta fins and a recessed glazed entrance at a tree-lined corner",
+    sector: "Commercial",
+    service: "Architectural Design",
+    description:
+      "A corner cut into the ground floor opens a shaded lobby to two streets. Above it, a regular series of terracotta fins gives the office floors a common rhythm.",
+  },
+  {
+    title: "Neighbourhood clinic",
+    image: "/clinic.webp",
+    detail: "Waiting chairs turn towards the garden beside the timber-lined reception area.",
+    coordination: "Identify which seats face the reception screen. Locate data, power and task lighting with the desk in its intended position.",
+    position: "45% center",
+    alt: "Daylit waiting room with an oak reception desk, garden windows and muted green seating",
+    sector: "Healthcare",
+    service: "Interior Design",
+    description:
+      "A long window brings the garden into a compact waiting room. The desk is the first point of contact, with consultation rooms set deeper into the plan.",
+  },
+  {
+    title: "Hospital arrival",
+    image: "/hospital.webp",
+    detail: "The canopy and columns define a sheltered route between drop-off and reception.",
+    coordination: "Review the passenger door swing alongside the columns and entrance doors. Coordinate the canopy drainage with the point where passengers step onto the walk.",
+    position: "60% center",
+    alt: "Wide sheltered hospital drop-off facing a planted forecourt",
+    sector: "Hospitals",
+    service: "Master Planning",
+    description:
+      "A projecting canopy marks the main door from the approach road. A sheltered edge gives people time to step out, orient themselves and reach reception.",
+  },
+] as const;
